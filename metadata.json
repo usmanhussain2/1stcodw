@@ -1,0 +1,8 @@
+{
+  "name": "QRPay - Next-Gen Fintech",
+  "description": "A high-end, AI-powered QR payment platform featuring 3D animations, real-time scanning, and a smart financial assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
